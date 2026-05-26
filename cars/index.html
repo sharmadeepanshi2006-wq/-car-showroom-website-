@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LuxMotors — Premium luxury and sports cars. Discover your dream car from our curated collection of the finest automobiles.">
+  <title>LuxMotors — Premium Cars &amp; Luxury Automobiles</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">🏎️</div>
+        LUX<span>MOTORS</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" class="active">Home</a>
+        <a href="cars.html">Inventory</a>
+        <a href="car-detail.html?id=1">Showcase</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <a href="cars.html" class="btn btn-primary btn-sm nav-cta">Explore Cars</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Experience The Art Of <span class="highlight">Luxury Driving</span></h1>
+        <p>Discover an exclusive collection of the world's finest automobiles. From sleek sports cars to elegant luxury sedans — your dream car awaits.</p>
+        <div class="hero-buttons">
+          <a href="cars.html" class="btn btn-primary">Browse Collection</a>
+          <a href="contact.html" class="btn btn-outline">Book Test Drive</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>500+</h3>
+            <p>Cars Sold</p>
+          </div>
+          <div class="stat-item">
+            <h3>50+</h3>
+            <p>Brands</p>
+          </div>
+          <div class="stat-item">
+            <h3>15+</h3>
+            <p>Years</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-glow"></div>
+        <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=800&q=80" alt="Luxury Sports Car">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BRANDS MARQUEE ========== -->
+  <div class="brands-section">
+    <div class="brands-track" id="brandsTrack">
+      <span class="brand-item">Mercedes-Benz</span>
+      <span class="brand-item">BMW</span>
+      <span class="brand-item">Audi</span>
+      <span class="brand-item">Porsche</span>
+      <span class="brand-item">Ferrari</span>
+      <span class="brand-item">Lamborghini</span>
+      <span class="brand-item">Tesla</span>
+      <span class="brand-item">Rolls-Royce</span>
+      <span class="brand-item">Bentley</span>
+      <span class="brand-item">Maserati</span>
+      <span class="brand-item">Aston Martin</span>
+      <span class="brand-item">McLaren</span>
+      <!-- duplicated for seamless loop -->
+      <span class="brand-item">Mercedes-Benz</span>
+      <span class="brand-item">BMW</span>
+      <span class="brand-item">Audi</span>
+      <span class="brand-item">Porsche</span>
+      <span class="brand-item">Ferrari</span>
+      <span class="brand-item">Lamborghini</span>
+      <span class="brand-item">Tesla</span>
+      <span class="brand-item">Rolls-Royce</span>
+      <span class="brand-item">Bentley</span>
+      <span class="brand-item">Maserati</span>
+      <span class="brand-item">Aston Martin</span>
+      <span class="brand-item">McLaren</span>
+    </div>
+  </div>
+
+  <!-- ========== FEATURED CARS ========== -->
+  <section class="featured-section" id="featured">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="subtitle">Our Collection</span>
+        <h2>Featured Vehicles</h2>
+        <p>Hand-picked luxury and performance cars from the world's most prestigious brands.</p>
+      </div>
+      <div class="cars-grid" id="featuredCarsGrid">
+        <!-- Rendered by JS -->
+      </div>
+      <div style="text-align:center; margin-top:48px;" class="fade-in">
+        <a href="cars.html" class="btn btn-outline">View All Cars →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image fade-in-left">
+          <img src="https://images.unsplash.com/photo-1562911791-c7a97b729ec5?w=700&q=80" alt="Our Showroom">
+          <div class="about-image-overlay">
+            <h4>15+</h4>
+            <p>Years of Excellence</p>
+          </div>
+        </div>
+        <div class="about-text fade-in-right">
+          <h2>Where Passion Meets <span class="highlight">Precision</span></h2>
+          <p>At LuxMotors, we believe every car tells a story. Since 2010, we've been curating the finest collection of luxury and performance vehicles for discerning enthusiasts who demand nothing but the best.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <div class="feature-icon">🏆</div>
+              <div>
+                <h4>Certified Quality</h4>
+                <p>Every car fully inspected</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">🛡️</div>
+              <div>
+                <h4>Extended Warranty</h4>
+                <p>Up to 5-year coverage</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">💰</div>
+              <div>
+                <h4>Best Pricing</h4>
+                <p>Competitive market rates</p>
+              </div>
+            </div>
+            <div class="about-feature">
+              <div class="feature-icon">🔄</div>
+              <div>
+                <h4>Easy Trade-In</h4>
+                <p>Hassle-free exchanges</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="subtitle">What We Offer</span>
+        <h2>Premium Services</h2>
+        <p>Comprehensive automotive services tailored to your needs.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fade-in">
+          <div class="service-icon">🚗</div>
+          <h3>Car Sales</h3>
+          <p>Browse our curated inventory of luxury, sports, and electric vehicles from top global brands.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">💳</div>
+          <h3>Financing</h3>
+          <p>Flexible financing options with competitive rates. Get pre-approved in minutes with easy EMI plans.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🔧</div>
+          <h3>Service Center</h3>
+          <p>State-of-the-art service facility with factory-trained technicians for all makes and models.</p>
+        </div>
+        <div class="service-card fade-in">
+          <div class="service-icon">🔄</div>
+          <h3>Trade-In</h3>
+          <p>Get the best value for your current vehicle. Instant valuations and seamless trade-in process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="subtitle">Testimonials</span>
+        <h2>What Our Clients Say</h2>
+        <p>Trusted by hundreds of happy customers worldwide.</p>
+      </div>
+      <div class="testimonials-slider fade-in">
+        <div class="testimonials-track" id="testimonialsTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">★★★★★</div>
+              <p>Absolutely incredible experience! The team at LuxMotors helped me find the perfect Porsche 911. Every detail was handled with care and professionalism.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-author-avatar">RK</div>
+                <div class="testimonial-author-info">
+                  <h4>Rajesh Kumar</h4>
+                  <span>Porsche 911 Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">★★★★★</div>
+              <p>The best car buying experience I've ever had. The inventory is stunning and the financing options made it so easy. My new BMW M4 is a dream come true!</p>
+              <div class="testimonial-author">
+                <div class="testimonial-author-avatar">AP</div>
+                <div class="testimonial-author-info">
+                  <h4>Ananya Patel</h4>
+                  <span>BMW M4 Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-content">
+              <div class="stars">★★★★★</div>
+              <p>From browsing to delivery, everything was seamless. LuxMotors truly understands luxury. My Mercedes-AMG GT is everything I hoped for and more.</p>
+              <div class="testimonial-author">
+                <div class="testimonial-author-avatar">VS</div>
+                <div class="testimonial-author-info">
+                  <h4>Vikram Singh</h4>
+                  <span>Mercedes-AMG GT Owner</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn" id="prevBtn" aria-label="Previous testimonial">◀</button>
+          <button class="slider-btn" id="nextBtn" aria-label="Next testimonial">▶</button>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-content fade-in">
+        <h2>Ready To Find Your <span class="highlight">Dream Car</span>?</h2>
+        <p>Visit our showroom or browse our online inventory. Our experts are here to help you every step of the way.</p>
+        <div class="cta-buttons">
+          <a href="cars.html" class="btn btn-primary">Browse Inventory</a>
+          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="nav-logo">
+              <div class="logo-icon">🏎️</div>
+              LUX<span>MOTORS</span>
+            </a>
+            <p>Your premier destination for luxury and performance automobiles. Experience automotive excellence since 2010.</p>
+            <div class="footer-social">
+              <a href="#" class="social-link" aria-label="Facebook">📘</a>
+              <a href="#" class="social-link" aria-label="Instagram">📸</a>
+              <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+              <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="cars.html">Inventory</a></li>
+              <li><a href="contact.html">Contact Us</a></li>
+              <li><a href="#">About</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Car Types</h4>
+            <ul>
+              <li><a href="cars.html">Sedans</a></li>
+              <li><a href="cars.html">SUVs</a></li>
+              <li><a href="cars.html">Sports Cars</a></li>
+              <li><a href="cars.html">Electric</a></li>
+            </ul>
+          </div>
+          <div class="footer-col footer-newsletter">
+            <h4>Newsletter</h4>
+            <p>Subscribe for exclusive offers, new arrivals, and automotive news.</p>
+            <form class="newsletter-form" id="newsletterForm">
+              <input type="email" placeholder="Enter your email" aria-label="Email for newsletter">
+              <button type="submit">Join</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 LuxMotors. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

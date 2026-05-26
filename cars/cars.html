@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse our complete collection of luxury cars, sports cars, SUVs, and electric vehicles. Filter by brand, type, and price.">
+    <title>Car Inventory — LuxMotors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">🏎️</div>
+                LUX<span>MOTORS</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="cars.html" class="active">Inventory</a>
+                <a href="car-detail.html?id=1">Showcase</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Get In Touch</a>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <div class="container">
+            <h1>Our <span style="color: var(--accent);">Collection</span></h1>
+            <p>Explore our handpicked inventory of luxury, sports, and electric vehicles.</p>
+        </div>
+    </div>
+
+    <!-- INVENTORY -->
+    <section class="inventory-section">
+        <div class="container">
+            <div class="inventory-layout">
+                <!-- Filter Sidebar -->
+                <aside class="filter-sidebar">
+                    <div class="filter-group">
+                        <h3>Brand</h3>
+                        <label class="filter-option"><input type="checkbox" value="Mercedes-Benz" data-filter="brand">
+                            Mercedes-Benz</label>
+                        <label class="filter-option"><input type="checkbox" value="BMW" data-filter="brand"> BMW</label>
+                        <label class="filter-option"><input type="checkbox" value="Audi" data-filter="brand">
+                            Audi</label>
+                        <label class="filter-option"><input type="checkbox" value="Porsche" data-filter="brand">
+                            Porsche</label>
+                        <label class="filter-option"><input type="checkbox" value="Ferrari" data-filter="brand">
+                            Ferrari</label>
+                        <label class="filter-option"><input type="checkbox" value="Tesla" data-filter="brand">
+                            Tesla</label>
+                        <label class="filter-option"><input type="checkbox" value="Lamborghini" data-filter="brand">
+                            Lamborghini</label>
+                        <label class="filter-option"><input type="checkbox" value="Rolls-Royce" data-filter="brand">
+                            Rolls-Royce</label>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Type</h3>
+                        <label class="filter-option"><input type="checkbox" value="Sedan" data-filter="type">
+                            Sedan</label>
+                        <label class="filter-option"><input type="checkbox" value="SUV" data-filter="type"> SUV</label>
+                        <label class="filter-option"><input type="checkbox" value="Sports" data-filter="type"> Sports
+                            Car</label>
+                        <label class="filter-option"><input type="checkbox" value="Electric" data-filter="type">
+                            Electric</label>
+                        <label class="filter-option"><input type="checkbox" value="Coupe" data-filter="type">
+                            Coupe</label>
+                    </div>
+                    <div class="filter-group">
+                        <h3>Price Range</h3>
+                        <div class="price-range">
+                            <input type="range" id="priceRange" min="20000" max="500000" value="500000" step="10000">
+                            <div class="price-labels">
+                                <span>$20K</span>
+                                <span id="priceValue">$500K</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Cars Grid -->
+                <div>
+                    <div class="sort-bar">
+                        <span class="results-count">Showing <strong id="resultsCount">0</strong> vehicles</span>
+                        <select class="sort-select" id="sortSelect">
+                            <option value="default">Sort By</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="name-az">Name: A-Z</option>
+                            <option value="year-new">Year: Newest</option>
+                        </select>
+                    </div>
+                    <div class="inventory-grid" id="inventoryGrid">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="index.html" class="nav-logo">
+                            <div class="logo-icon">🏎️</div>
+                            LUX<span>MOTORS</span>
+                        </a>
+                        <p>Your premier destination for luxury and performance automobiles.</p>
+                        <div class="footer-social">
+                            <a href="#" class="social-link">📘</a>
+                            <a href="#" class="social-link">📸</a>
+                            <a href="#" class="social-link">🐦</a>
+                            <a href="#" class="social-link">🎬</a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="cars.html">Inventory</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Car Types</h4>
+                        <ul>
+                            <li><a href="#">Sedans</a></li>
+                            <li><a href="#">SUVs</a></li>
+                            <li><a href="#">Sports Cars</a></li>
+                            <li><a href="#">Electric</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col footer-newsletter">
+                        <h4>Newsletter</h4>
+                        <p>Subscribe for exclusive offers and new arrivals.</p>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" placeholder="Enter your email">
+                            <button type="submit">Join</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LuxMotors. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
